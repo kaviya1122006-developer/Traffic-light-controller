@@ -1,0 +1,10 @@
+# QuestaSim generated files
+work/
+*.wlf
+*.bak
+*.log
+transcript
+*.jou
+
+# Temporary files
+*.tmp
